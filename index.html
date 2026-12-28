@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0E1A22">
+<meta name="description" content="Two problems can wear different clothes and have the same bones. See the bones before you solve.">
+<title>Same Bones</title>
+<meta property="og:title" content="Same Bones">
+<meta property="og:description" content="Three maths problems. Two are the same underneath. Can you see which two, without solving anything?">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mh87-cloud.github.io/same-bones/">
+<meta property="og:image" content="https://mh87-cloud.github.io/same-bones/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2306141C'/%3E%3Cpath d='M5 11h22M5 21h13' stroke='%23D8F0FA' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <pattern id="c-shirt" width="28" height="34" patternUnits="userSpaceOnUse"><rect width="28" height="34" fill="#1F4E9B"/><path d="M5 0v34M9 0v34" stroke="#F4EBD6" stroke-width="2"/><circle cx="19" cy="9" r="4" fill="#E4572E"/><circle cx="19" cy="26" r="4" fill="#F4EBD6"/><circle cx="19" cy="26" r="1.5" fill="#1F4E9B"/></pattern>
+    <pattern id="c-road" width="34" height="34" patternUnits="userSpaceOnUse"><rect width="34" height="34" fill="#B4442C"/><path d="M0 6h34M0 28h34" stroke="#231712" stroke-width="6"/><path d="M5 17h20" stroke="#FBE7B5" stroke-width="5"/></pattern>
+    <pattern id="c-maize" width="30" height="34" patternUnits="userSpaceOnUse"><rect width="30" height="34" fill="#1E6B3A"/><path d="M3 34C3 18 8 6 15 1C22 6 27 18 27 34" fill="none" stroke="#A8D15C" stroke-width="3"/><g fill="#FFC93C"><ellipse cx="11" cy="14" rx="3" ry="4"/><ellipse cx="19" cy="14" rx="3" ry="4"/><ellipse cx="11" cy="24" rx="3" ry="4"/><ellipse cx="19" cy="24" rx="3" ry="4"/><ellipse cx="15" cy="7" rx="2.5" ry="3"/></g></pattern>
+    <pattern id="c-school" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#7A1F3D"/><path d="M0 0h9v18H0z" fill="#F4EBD6" opacity=".35"/><path d="M0 0h18v9H0z" fill="#F4EBD6" opacity=".35"/></pattern>
+    <pattern id="c-tank" width="36" height="17" patternUnits="userSpaceOnUse"><rect width="36" height="17" fill="#0B6E7A"/><path d="M0 7q9-8 18 0t18 0" fill="none" stroke="#E8FBFF" stroke-width="3.5"/><path d="M0 14q9-8 18 0t18 0" fill="none" stroke="#5FD0DC" stroke-width="2"/></pattern>
+    <pattern id="c-book" width="34" height="34" patternUnits="userSpaceOnUse"><rect width="34" height="34" fill="#5B3A8E"/><path d="M4 9q7-4 13 2q6-6 13-2v16q-7-4-13 2q-6-6-13-2z" fill="#F4EBD6"/><path d="M17 11v16" stroke="#5B3A8E" stroke-width="2"/><path d="M7 14h6M7 19h6M21 14h6M21 19h6" stroke="#E4A11B" stroke-width="2"/></pattern>
+    <pattern id="c-money" width="34" height="34" patternUnits="userSpaceOnUse"><rect width="34" height="34" fill="#0B4F42"/><g fill="none" stroke="#F0C24B"><circle cx="17" cy="17" r="13" stroke-width="4"/><circle cx="17" cy="17" r="6" stroke-width="2.5"/><circle cx="0" cy="0" r="7" stroke-width="3"/><circle cx="34" cy="0" r="7" stroke-width="3"/><circle cx="0" cy="34" r="7" stroke-width="3"/><circle cx="34" cy="34" r="7" stroke-width="3"/></g></pattern>
+    <pattern id="c-rice" width="28" height="34" patternUnits="userSpaceOnUse"><rect width="28" height="34" fill="#B97A0A"/><g fill="#FFF8E7"><ellipse cx="7" cy="8" rx="6" ry="2.8" transform="rotate(35 7 8)"/><ellipse cx="21" cy="14" rx="6" ry="2.8" transform="rotate(-40 21 14)"/><ellipse cx="9" cy="25" rx="6" ry="2.8" transform="rotate(-15 9 25)"/><ellipse cx="22" cy="29" rx="6" ry="2.8" transform="rotate(55 22 29)"/></g></pattern>
+    <pattern id="c-phone" width="30" height="34" patternUnits="userSpaceOnUse"><rect width="30" height="34" fill="#22143F"/><path d="M0 11l7.500-7 7.500 7 7.500-7 7.500 7M0 32l7.500-7 7.500 7 7.500-7 7.500 7" fill="none" stroke="#F0489A" stroke-width="4"/><circle cx="7.500" cy="18" r="3" fill="#48E0E4"/><circle cx="22.500" cy="18" r="3" fill="#48E0E4"/></pattern>
+  </defs>
+</svg>
+
+<main>
+  <section id="opening" aria-labelledby="title">
+    <h1 id="title">Same Bones</h1>
+    <p class="lead">Tap the two that are the same underneath. <strong>Don't solve anything.</strong></p>
+    <p class="why">In a textbook the heading tells you what kind of problem it is. In the exam the heading is gone.</p>
+    <div class="stage" id="stage">
+      <div class="cards three" id="openCards"></div>
+      <div id="sweep" aria-hidden="true" hidden></div>
+    </div>
+    <div id="openAfter" hidden>
+      <p class="say" id="openSay"></p>
+      <p class="two-things">Before any sum, ask two things: <strong>What do I know? What is missing?</strong></p>
+      <div class="row">
+        <a class="btn main" href="#round1">Next: pair eight</a>
+        <button class="btn" id="openFlip" type="button">Show the words</button>
+      </div>
+    </div>
+    <p class="jump"><a href="#homework">Go straight to the homework mixer</a></p>
+  </section>
+
+  <section id="round1" aria-labelledby="h-r1">
+    <h2 id="h-r1">Pair these eight</h2>
+    <p>Tap two that have the same bones. Pull the X-ray sheet over any card when you like.</p>
+    <div id="sheet" hidden>
+      <button id="grip" type="button" aria-label="X-ray sheet. Press to raise or lower it. Arrow keys move it.">X-ray sheet <span aria-hidden="true">· drag me</span></button>
+      <button id="away" type="button" hidden>Put away</button>
+      <div id="film" aria-hidden="true"></div>
+    </div>
+    <div class="cards grid" id="cards1"></div>
+    <div class="row"><button class="btn main" id="check1" type="button" hidden>Check my pairs</button></div>
+    <div class="result" id="result1" tabindex="-1" hidden>
+      <p class="score" id="score1"></p>
+      <ul id="lines1"></ul>
+      <div class="row">
+        <a class="btn main" href="#round2">Next: without the X-ray</a>
+        <button class="btn" id="flip1" type="button">Show the words</button>
+        <button class="btn" id="redo1" type="button">Pair them again</button>
+      </div>
+      <details><summary>Show the answers</summary><ul id="answers1"></ul></details>
+    </div>
+  </section>
+
+  <section id="round2" aria-labelledby="h-r2">
+    <h2 id="h-r2">Now without the X-ray</h2>
+    <div id="locked2">
+      <p>Eight new cards. This opens when you have checked your first eight.</p>
+      <button class="btn" id="open2" type="button">Open it now</button>
+    </div>
+    <div id="body2" hidden>
+      <p>Tap two that have the same bones.</p>
+      <div class="cards grid" id="cards2"></div>
+      <div class="row"><button class="btn main" id="check2" type="button" hidden>Check my pairs</button></div>
+      <div class="result" id="result2" tabindex="-1" hidden>
+        <p class="score" id="score2"></p>
+        <p id="first2"></p>
+        <ul id="lines2"></ul>
+        <div class="row">
+          <button class="btn main" id="copyResult" type="button">Copy my result</button>
+          <button class="btn" id="flip2" type="button">Show the words</button>
+          <button class="btn" id="again" type="button">Again</button>
+        </div>
+        <details><summary>Show the answers</summary><ul id="answers2"></ul></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="dress" aria-labelledby="h-dress">
+    <h2 id="h-dress">Now dress the bones yourself</h2>
+    <p>Two people, one phone.</p>
+    <div id="dWrite">
+      <div class="bare" id="dBones"></div>
+      <label for="story">Write a story that fits these bones. Use something from your own life.</label>
+      <textarea id="story" maxlength="240" rows="4" autocomplete="off" aria-describedby="count"></textarea>
+      <p class="small" id="count">0 of 240</p>
+      <p id="hint" role="status"></p>
+      <button class="btn main" id="hand" type="button">Hand the phone to a friend</button>
+    </div>
+    <div id="dRead" hidden>
+      <p class="story" id="dStory" tabindex="-1"></p>
+      <h3 id="h-which">Which bones does this story have?</h3>
+      <div id="choices" role="group" aria-labelledby="h-which"></div>
+    </div>
+    <div id="dResult" tabindex="-1" hidden>
+      <p class="score" id="dSay"></p>
+      <p class="story" id="dStory2"></p>
+      <div id="dTwo"></div>
+      <div class="row">
+        <button class="btn" id="change" type="button">Change the story</button>
+        <button class="btn main" id="swap" type="button">Swap roles</button>
+      </div>
+    </div>
+    <p class="small">The page can't tell who is right. You two can.</p>
+  </section>
+
+  <section id="homework" aria-labelledby="h-hw">
+    <h2 id="h-hw">Take the headings off your homework</h2>
+    <p>Your textbook puts the same kind of problem under one heading. The heading does the thinking for you. Type which exercises you have already learned.</p>
+    <form id="mixer" novalidate>
+      <div id="rows"></div>
+      <button class="btn" id="addRow" type="button">Add an exercise</button>
+      <div class="tonight">
+        <label for="wanted">How many tonight?</label>
+        <input id="wanted" inputmode="numeric" autocomplete="off" value="9" maxlength="5">
+        <button class="btn main" type="submit">Mix them</button>
+      </div>
+    </form>
+    <div id="notes" role="status"></div>
+    <div id="list" tabindex="-1" hidden>
+      <h3>Homework tonight</h3>
+      <ol id="items"></ol>
+      <div class="row noprint">
+        <button class="btn main" id="copyList" type="button">Copy</button>
+        <button class="btn" id="printList" type="button">Print</button>
+        <button class="btn" id="mixAgain" type="button">Mix again</button>
+      </div>
+    </div>
+    <p class="small">Works with any book. Nothing is saved or sent.</p>
+  </section>
+
+  <section id="class" aria-labelledby="h-class">
+    <h2 id="h-class">A class without phones</h2>
+    <p>Groups of four. Pair the cards, then turn them over.</p>
+    <div class="row"><button class="btn" id="printRound" type="button">Print the cards</button><button class="btn" id="printPaper" type="button">Print the paper check</button></div>
+    <p class="small">The cards are two pages on one sheet of paper: print on both sides and flip on the long edge. Print the paper check on one side only, because page 2 is for the teacher.</p>
+  </section>
+
+  <section id="about" aria-labelledby="h-mix">
+    <h2 id="h-mix">Does mixing help?</h2>
+    <p>In a study with physics problems, beginners sorted them by what the story shows, experts by the principle underneath (Chi and others, 1981). In a school trial with 54 classes and 787 students in the US, mixed homework gave 61% on a surprise test a month later, and the same problems in blocks gave 38% (Rohrer and others, 2020). That trial tested mixing, not this page.</p>
+
+    <h2>How we tested this page</h2>
+    <ul id="tested"></ul>
+    <p>It has not been tried with real students yet.</p>
+    <button class="btn" id="runTests" type="button">Run the tests again</button>
+    <div id="testOut" role="status"></div>
+
+    <h2>What it can't do</h2>
+    <ul>
+      <li>It has 19 cards on the screen, 8 more for the paper check, and four kinds of bones.</li>
+      <li>Real problems often have more than one step.</li>
+      <li>It can't check the stories you write.</li>
+      <li>The mixer does not read your book. It only changes the order of question numbers.</li>
+      <li>It has not been tried with real students yet.</li>
+    </ul>
+    <h2>How we would know that it works</h2>
+    <p>This trial is planned, not done. One class is split in two halves by lot. For 20 minutes one half sorts sixteen problems with Same Bones and the other half solves the same ones under headings. A week later everybody gets the paper check: eight new problems, first to pair, then to solve. It is marked by someone who doesn't know who was in which half.</p>
+    <p>It works if the Same Bones half solves on average at least one more of the eight problems. More right pairs alone don't count, because only that half has practised pairing. If not, the pairing game changes or goes, and only the mixer, which has a trial behind it, stays.</p>
+
+    <h2>What is old and what is new here</h2>
+    <p>Old and proven: drawing problems as bars, and mixed practice.</p>
+    <p>New here: cloth that tempts you to the wrong pair, sorting without solving, a friend as the judge of your own story, and a mixer for any book.</p>
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li>Rohrer, Dedrick, Hartwig and Cheung (2020). <a href="https://eric.ed.gov/?id=EJ1237752" target="_blank" rel="noopener">A randomized controlled trial of interleaved mathematics practice</a>. Journal of Educational Psychology, 112(1), 40-52.</li>
+      <li>Chi, Feltovich and Glaser (1981). <a href="https://asu.elsevierpure.com/en/publications/categorization-and-representation-of-physics-problems-by-experts-/" target="_blank" rel="noopener">Categorization and representation of physics problems by experts and novices</a>. Cognitive Science, 5, 121-152.</li>
+    </ul>
+  </section>
+</main>
+
+<p class="sr" id="say" aria-live="polite"></p>
+<div id="printCards" aria-hidden="true"></div>
+<div id="printCheck" aria-hidden="true"></div>
+<noscript><p class="noscript">This page needs JavaScript to show the cards.</p></noscript>
+
+<script src="core.js"></script>
+<script src="results.js"></script>
+<script src="test.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
