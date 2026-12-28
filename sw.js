@@ -1,5 +1,5 @@
 // Keeps a copy of the page so it works without a connection. Change VERSION when a file changes.
-const VERSION = 'same-bones-4';
+const VERSION = 'same-bones-5';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'core.js', 'test.js', 'results.js', 'fonts/lexend.woff2'];
 
 self.addEventListener('install', e => {

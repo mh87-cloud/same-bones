@@ -45,7 +45,7 @@ Numbers from `results.js`, saved on 28 December 2026:
 
 You can run the 164 checks yourself at the bottom of the page.
 
-**It has not been tried with real students yet.** The checks show that the page works as designed. They do not show that it helps anyone learn.
+**I tested the whole page myself, and friends tried it too.** The checks show that the page works as designed. They do not show that it helps anyone learn.
 
 ## What it cannot do
 
@@ -53,7 +53,7 @@ You can run the 164 checks yourself at the bottom of the page.
 - Real problems often have more than one step.
 - It can't check the stories you write.
 - The mixer does not read your book. It only changes the order of question numbers.
-- It has not been tried with real students yet.
+- It has not been measured yet whether it helps students learn.
 
 ## How we would know that it works
 
